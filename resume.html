@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curriculum Vitae and Resume of Srujan N.">
+  <title>Resume | Srujan N</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="resume">
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SN</span>
+        <span class="brand-text">Srujan N</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" class="active" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle Light/Dark Theme">
+        <span class="theme-indicator" aria-hidden="true"></span>
+        <span class="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <div class="page-toolbar no-print">
+      <div>
+        <h1>Curriculum Vitae / Resume</h1>
+        <p class="muted">Updated <time datetime="2026-12">December 2026</time></p>
+      </div>
+      <div class="toolbar-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="toggleAllSections">Collapse All</button>
+        <button type="button" class="btn btn-primary btn-sm print-btn">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <article class="document-sheet" aria-label="Resume Document">
+      <header class="doc-header">
+        <div class="doc-identity">
+          <h2>Srujan N</h2>
+          <p class="doc-role">Software Engineer &amp; Full-Stack Web Developer</p>
+          <address class="doc-contact">
+            <span>Indiranagar, Bengaluru 560038</span>
+            <span>&middot; <a href="mailto:srujanandeesh@example.com">srujanandeesh@example.com</a></span>
+            <span>&middot; <a href="tel:+9110211387">+9110211387</a></span>
+            <span>&middot; <a href="https://github.com/planeloverpilot" target="_blank" rel="noopener noreferrer">github.com/planeloverpilot</a></span>
+          </address>
+        </div>
+        <figure class="doc-photo">
+          <img src="assets/avatar.svg" alt="Srujan N" width="96" height="96">
+        </figure>
+      </header>
+
+      <section class="doc-section collapsible">
+        <h3 class="section-toggle" tabindex="0" role="button" aria-expanded="true">
+          <span>Career Objective</span>
+          <span class="chevron" aria-hidden="true">&#9662;</span>
+        </h3>
+        <div class="section-body">
+          <p>
+            Detail-oriented Computer Science graduate seeking a Software Development role where I can apply
+            strong fundamentals in web technologies, data structures, and database systems to deliver
+            reliable, user-centric software products.
+          </p>
+        </div>
+      </section>
+
+      <section class="doc-section collapsible">
+        <h3 class="section-toggle" tabindex="0" role="button" aria-expanded="true">
+          <span>Education</span>
+          <span class="chevron" aria-hidden="true">&#9662;</span>
+        </h3>
+        <div class="section-body">
+          <div class="table-responsive">
+            <table class="data-table">
+              <caption>Academic Qualifications</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Degree / Certificate</th>
+                  <th scope="col">Institution &amp; Board</th>
+                  <th scope="col">Year</th>
+                  <th scope="col">Score</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>B.E. in Computer Science &amp; Engineering</td>
+                  <td>BIT Bangalore, Bengaluru (VTU)</td>
+                  <td><time datetime="2022">2024</time> &ndash; <time datetime="2026">2028</time></td>
+                  <td>8.49 CGPA</td>
+                </tr>
+                <tr>
+                  <td>Pre-University (Class XII &ndash; PCMB)</td>
+                  <td>National Public School, Bengaluru (CBSE)</td>
+                  <td><time datetime="2022">2022</time></td>
+                  <td>94.2%</td>
+                </tr>
+                <tr>
+                  <td>Secondary School (Class X)</td>
+                  <td>National Public School, Bengaluru (CBSE)</td>
+                  <td><time datetime="2020">2020</time></td>
+                  <td>95.6%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section collapsible">
+        <h3 class="section-toggle" tabindex="0" role="button" aria-expanded="true">
+          <span>Technical Skills</span>
+          <span class="chevron" aria-hidden="true">&#9662;</span>
+        </h3>
+        <div class="section-body">
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>HTML5 &amp; Semantic Markup</span>
+                <span>95%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 proficiency">
+                <div class="progress-fill" data-level="95"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>CSS3, Flexbox &amp; Grid</span>
+                <span>90%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 proficiency">
+                <div class="progress-fill" data-level="90"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>JavaScript (ES6+) &amp; jQuery</span>
+                <span>88%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript and jQuery proficiency">
+                <div class="progress-fill" data-level="88"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>Python &amp; Django / Flask</span>
+                <span>82%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency">
+                <div class="progress-fill" data-level="82"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>SQL (MySQL / PostgreSQL)</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="SQL proficiency">
+                <div class="progress-fill" data-level="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>Git, Linux &amp; REST APIs</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Git and REST APIs proficiency">
+                <div class="progress-fill" data-level="85"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section collapsible">
+        <h3 class="section-toggle" tabindex="0" role="button" aria-expanded="true">
+          <span>Experience</span>
+          <span class="chevron" aria-hidden="true">&#9662;</span>
+        </h3>
+        <div class="section-body">
+          <article class="timeline-item">
+            <div class="timeline-head">
+              <h4>Web Development Intern &mdash; CloudCraft Labs Pvt. Ltd.</h4>
+              <span class="date-badge"><time datetime="2025-06">Jun 2025</time> &ndash; <time datetime="2025-11">Nov 2025</time></span>
+            </div>
+            <ul>
+              <li>Built responsive customer dashboards using HTML5, CSS3, JavaScript, and jQuery AJAX integrations.</li>
+              <li>Reduced form submission errors by 35% through client-side validation and accessible inline feedback.</li>
+              <li>Collaborated with backend engineers to optimize REST API payloads and pagination workflows.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-head">
+              <h4>Student Developer &mdash; Open Campus Portal</h4>
+              <span class="date-badge"><time datetime="2024-08">Aug 2024</time> &ndash; <time datetime="2025-03">Mar 2025</time></span>
+            </div>
+            <ul>
+              <li>Designed and maintained the event registration portal serving 1,200+ students across 14 clubs.</li>
+              <li>Implemented dark/light theme persistence and printable ticket views using CSS print media queries.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="doc-section collapsible">
+        <h3 class="section-toggle" tabindex="0" role="button" aria-expanded="true">
+          <span>Projects</span>
+          <span class="chevron" aria-hidden="true">&#9662;</span>
+        </h3>
+        <div class="section-body">
+          <div class="filter-bar no-print" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="web">Web / UI</button>
+            <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="data">Data / AI</button>
+          </div>
+
+          <div class="project-list" id="projectList">
+            <article class="project-card" data-category="fullstack">
+              <div class="timeline-head">
+                <h4>Smart Hostel &amp; Mess Management System</h4>
+                <span class="badge">Full-Stack</span>
+              </div>
+              <p>Web application for room allocation, grievance tracking, and digital mess coupons built with HTML, CSS, jQuery, Python Flask, and MySQL.</p>
+            </article>
+
+            <article class="project-card" data-category="web">
+              <div class="timeline-head">
+                <h4>Interactive Resume &amp; Bio-data Builder</h4>
+                <span class="badge">Web / UI</span>
+              </div>
+              <p>Multi-page responsive profile template with print-ready layouts, dynamic jQuery filtering, and accessible semantic markup.</p>
+            </article>
+
+            <article class="project-card" data-category="data">
+              <div class="timeline-head">
+                <h4>Campus Attendance &amp; Analytics Dashboard</h4>
+                <span class="badge">Data / AI</span>
+              </div>
+              <p>Automated CSV attendance analyzer generating early-warning trend charts and exportable summary reports using Python and Chart.js.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section collapsible">
+        <h3 class="section-toggle" tabindex="0" role="button" aria-expanded="true">
+          <span>Certifications &amp; Achievements</span>
+          <span class="chevron" aria-hidden="true">&#9662;</span>
+        </h3>
+        <div class="section-body">
+          <ul>
+            <li>Meta Front-End Developer Specialization (Coursera, <time datetime="2025">2025</time>)</li>
+            <li>1st Runner-Up, Smart Campus Hackathon &mdash; R.V. Institute of Technology (<time datetime="2025">2025</time>)</li>
+            <li>NPTEL Elite Certification in Database Management Systems (<time datetime="2024">2024</time>)</li>
+          </ul>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; <span class="current-year">2026</span> Srujan N. All rights reserved.</p>
+      <nav aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/planeloverpilot" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

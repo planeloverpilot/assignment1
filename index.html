@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website of Srujan N featuring Resume, Bio-data, and Contact pages.">
+  <title>Srujan N | Profile &amp; Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SN</span>
+        <span class="brand-text">Srujan N</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle Light/Dark Theme">
+        <span class="theme-indicator" aria-hidden="true"></span>
+        <span class="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow" id="dynamicGreeting">Profile Index &mdash; Bengaluru</p>
+          <h1>Srujan N</h1>
+          <p class="subtitle">Computer Science Engineer &amp; Full-Stack Web Developer</p>
+          <p class="lead">
+            Focused on reliable web interfaces, clean data modeling, and maintainable backend services.
+            Access my full curriculum vitae, structured bio-data record, or direct contact channels below.
+          </p>
+          <div class="hero-actions">
+            <a href="resume.html" class="btn btn-primary">View Resume</a>
+            <a href="biodata.html" class="btn btn-outline">View Bio-data</a>
+            <a href="contact.html" class="btn btn-outline">Contact</a>
+            <a href="https://github.com/planeloverpilot" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <img src="assets/avatar.svg" alt="Portrait illustration of Srujan N" width="200" height="200">
+          <figcaption>Bengaluru, Karnataka &middot; Open to SWE Roles</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Directory</h2>
+          <p>Core profile documents and communication channels.</p>
+        </header>
+
+        <div class="card-grid">
+          <article class="card">
+            <span class="card-index">01 / DOCUMENT</span>
+            <h3>Resume</h3>
+            <p>
+              Career objective, technical proficiency breakdown, internship experience,
+              filtered engineering projects, and certifications.
+            </p>
+            <ul class="tag-list">
+              <li>HTML5 / CSS3</li>
+              <li>JS / jQuery</li>
+              <li>Python &amp; SQL</li>
+            </ul>
+            <a href="resume.html" class="card-link">Open Resume &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="card-index">02 / RECORD</span>
+            <h3>Bio-data</h3>
+            <p>
+              Formal personal particulars, family background, tabulated academic records,
+              languages, strengths, and signed declaration.
+            </p>
+            <ul class="tag-list">
+              <li>Personal Details</li>
+              <li>Academic Table</li>
+              <li>A4 Print-Ready</li>
+            </ul>
+            <a href="biodata.html" class="card-link">Open Bio-data &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="card-index">03 / INQUIRY</span>
+            <h3>Contact</h3>
+            <p>
+              Validated inquiry form with real-time field checks, direct contact links,
+              one-click email copy, and availability details.
+            </p>
+            <ul class="tag-list">
+              <li>Validation</li>
+              <li>Direct Channels</li>
+              <li>FAQs</li>
+            </ul>
+            <a href="contact.html" class="card-link">Open Contact &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Summary Specifications</h2>
+          <p>Key academic and technical profile metrics.</p>
+        </header>
+
+        <dl class="stat-grid">
+          <div class="stat-box">
+            <dt>Qualification</dt>
+            <dd>B.E. Computer Science (8.49 CGPA)</dd>
+          </div>
+          <div class="stat-box">
+            <dt>Experience</dt>
+            <dd>2+ Years (Internships &amp; Projects)</dd>
+          </div>
+          <div class="stat-box">
+            <dt>Core Stack</dt>
+            <dd>HTML5, CSS3, JS, jQuery, React, Node.js</dd>
+          </div>
+          <div class="stat-box">
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/planeloverpilot" target="_blank" rel="noopener noreferrer">github.com/planeloverpilot</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span class="current-year">2026</span> Srujan N.</p>
+      <nav aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/planeloverpilot" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

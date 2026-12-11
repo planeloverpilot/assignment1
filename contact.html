@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Srujan N using the interactive form or direct channels.">
+  <title>Contact | Srujan N</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SN</span>
+        <span class="brand-text">Srujan N</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle Light/Dark Theme">
+        <span class="theme-indicator" aria-hidden="true"></span>
+        <span class="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <header class="section-header">
+      <h1>Get in Touch</h1>
+      <p>Send an inquiry regarding job opportunities, collaborations, or references.</p>
+    </header>
+
+    <div class="contact-grid">
+      <section class="card" aria-labelledby="formHeading">
+        <h2 id="formHeading">Send a Message</h2>
+        <form id="contactForm" novalidate>
+          <fieldset>
+            <legend>Visitor Details</legend>
+
+            <div class="form-group">
+              <label for="visitorName">Full Name <span class="required">*</span></label>
+              <input type="text" id="visitorName" name="visitorName" placeholder="e.g., Priya Nair" required minlength="2">
+              <small class="error-msg" id="nameError" aria-live="polite"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="visitorEmail">Email Address <span class="required">*</span></label>
+              <input type="email" id="visitorEmail" name="visitorEmail" placeholder="e.g., priya@company.com" required>
+              <small class="error-msg" id="emailError" aria-live="polite"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="inquiryTopic">Subject / Purpose</label>
+              <select id="inquiryTopic" name="inquiryTopic">
+                <option value="recruitment">Recruitment / Job Opportunity</option>
+                <option value="freelance">Web Development Project</option>
+                <option value="academic">Academic / Bio-data Verification</option>
+                <option value="other">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="visitorMessage">Message <span class="required">*</span></label>
+              <textarea id="visitorMessage" name="visitorMessage" rows="5" maxlength="500" placeholder="Write your message here (minimum 10 characters)..." required></textarea>
+              <div class="field-meta">
+                <small class="error-msg" id="messageError" aria-live="polite"></small>
+                <small class="char-counter" id="charCounter">0 / 500</small>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <button type="reset" class="btn btn-outline">Clear Form</button>
+          </div>
+
+          <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+        </form>
+      </section>
+
+      <aside class="contact-sidebar">
+        <section class="card">
+          <h2>Direct Contact</h2>
+          <address class="contact-details">
+            <p><strong>Location:</strong><br>Indiranagar, Bengaluru, Karnataka 560038</p>
+            <p><strong>Email:</strong><br><a href="mailto:srujanandeesh@example.com">srujanandeesh@example.com</a></p>
+            <p><strong>Phone:</strong><br><a href="tel:+9110211387">+9110211387</a></p>
+            <p><strong>GitHub:</strong><br><a href="https://github.com/planeloverpilot" target="_blank" rel="noopener noreferrer">github.com/planeloverpilot</a></p>
+          </address>
+          <button type="button" class="btn btn-secondary btn-sm" id="copyEmailBtn">Copy Email Address</button>
+          <span id="copyStatus" class="copy-status" aria-live="polite"></span>
+        </section>
+
+        <section class="card">
+          <h2>Quick FAQs</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">Are printable copies available?</button>
+              <div class="faq-answer">
+                <p>Yes! Both the Resume and Bio-data pages include dedicated Print/PDF buttons formatted for A4 pages.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">What is your notice period / availability?</button>
+              <div class="faq-answer">
+                <p>Available immediately for full-time software engineering roles and internships in Bengaluru or remote.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span class="current-year">2026</span> Srujan N. All rights reserved.</p>
+      <nav aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/planeloverpilot" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

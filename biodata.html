@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official Bio-data of Srujan N with personal, family, and educational details.">
+  <title>Bio-data | SRUJAN N</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="biodata">
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SN</span>
+        <span class="brand-text">SRUJAN N</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html" class="active" aria-current="page">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle Light/Dark Theme">
+        <span class="theme-indicator" aria-hidden="true"></span>
+        <span class="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <div class="page-toolbar no-print">
+      <div>
+        <h1>Personal Bio-data</h1>
+        <p class="muted">Structured personal, family, and academic profile</p>
+      </div>
+      <div class="toolbar-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="highlightToggle">Highlight Key Fields</button>
+        <button type="button" class="btn btn-primary btn-sm print-btn">Print Bio-data</button>
+      </div>
+    </div>
+
+    <article class="document-sheet biodata-sheet" aria-label="Bio-data Document">
+      <header class="biodata-title-block">
+        <h2>BIO-DATA</h2>
+        <figure class="biodata-photo">
+          <img src="assets/avatar.svg" alt="Passport-style portrait of Srujan N" width="110" height="110">
+        </figure>
+      </header>
+
+      <section class="doc-section">
+        <h3>1. Personal Information</h3>
+        <div class="table-responsive">
+          <table class="biodata-table">
+            <caption>Personal Particulars</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Full Name</th>
+                <td class="key-field">SRUJAN NANDEESH</td>
+              </tr>
+              <tr>
+                <th scope="row">Date of Birth</th>
+                <td class="key-field"><time datetime="2004-05-14">21 Jul 2006</time> (Age: <span id="calculatedAge">20</span> Years)</td>
+              </tr>
+              <tr>
+                <th scope="row">Gender</th>
+                <td>Male</td>
+              </tr>
+              <tr>
+                <th scope="row">Nationality</th>
+                <td>Indian</td>
+              </tr>
+              <tr>
+                <th scope="row">Marital Status</th>
+                <td>Single</td>
+              </tr>
+              <tr>
+                <th scope="row">Blood Group</th>
+                <td>O Positive (O+)</td>
+              </tr>
+              <tr>
+                <th scope="row">Languages Known</th>
+                <td class="key-field">English (Fluent), Hindi (Fluent), Kannada (Conversational)</td>
+              </tr>
+              <tr>
+                <th scope="row">Permanent Address</th>
+                <td>#42, 3rd Cross, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka &ndash; 560038</td>
+              </tr>
+              <tr>
+                <th scope="row">Contact Number</th>
+                <td><a href="tel:+9110211387">+9110211387</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Email Address</th>
+                <td><a href="mailto:srujanandeesh@example.com">srujanandeesh@example.com</a></td>
+              </tr>
+              <tr>
+                <th scope="row">GitHub</th>
+                <td><a href="https://github.com/planeloverpilot" target="_blank" rel="noopener noreferrer">github.com/planeloverpilot</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h3>2. Family Background</h3>
+        <dl class="info-dl">
+          <div class="info-row">
+            <dt>Father's Name</dt>
+            <dd>Nandeesh M</dd>
+          </div>
+          <div class="info-row">
+            <dt>Father's Occupation</dt>
+            <dd>Senior Civil Engineer, Public Works Department</dd>
+          </div>
+          <div class="info-row">
+            <dt>Mother's Name</dt>
+            <dd>Roopa Nandeesh</dd>
+          </div>
+          <div class="info-row">
+            <dt>Mother's Occupation</dt>
+            <dd>High School Mathematics Teacher</dd>
+          </div>
+          <div class="info-row">
+            <dt>Siblings</dt>
+            <dd>none</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="doc-section">
+        <h3>3. Educational Qualifications</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <caption>Summary of Academic Records</caption>
+            <thead>
+              <tr>
+                <th scope="col">Qualification</th>
+                <th scope="col">University / Board</th>
+                <th scope="col">Institution</th>
+                <th scope="col">Passing Year</th>
+                <th scope="col">Percentage / CGPA</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>B.E. (Computer Science)</td>
+                <td>VTU, Belagavi</td>
+                <td>BIT Bangalore</td>
+                <td>2028</td>
+                <td class="key-field">8.49 CGPA</td>
+              </tr>
+              <tr>
+                <td>Class XII (Senior Secondary)</td>
+                <td>CBSE</td>
+                <td>National Public School, Indiranagar</td>
+                <td>2022</td>
+                <td>94.2%</td>
+              </tr>
+              <tr>
+                <td>Class X (Secondary)</td>
+                <td>CBSE</td>
+                <td>National Public School, Indiranagar</td>
+                <td>2020</td>
+                <td>95.6%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h3>4. Strengths, Hobbies &amp; Interests</h3>
+        <div class="two-col-lists">
+          <div>
+            <h4>Key Strengths</h4>
+            <ul>
+              <li>Analytical problem-solving and debugging</li>
+              <li>Clear written and verbal communication</li>
+              <li>Adaptability and collaborative teamwork</li>
+              <li>Consistent time management</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Hobbies &amp; Co-curriculars</h4>
+            <ul>
+              <li>Open-source web UI experimentation</li>
+              <li>District-level Badminton and Chess</li>
+              <li>Landscape photography &amp; sketching</li>
+              <li>Reading technology &amp; science non-fiction</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section declaration-box">
+        <h3>5. Declaration</h3>
+        <p>
+          I hereby declare that all the information furnished above is true, complete, and accurate to the
+          best of my knowledge and belief.
+        </p>
+        <div class="signature-row">
+          <div>
+            <p><strong>Place:</strong> Bengaluru</p>
+            <p><strong>Date:</strong> <time id="todayDate" datetime="2026-12-11">11 December 2026</time></p>
+          </div>
+          <div class="signature-block">
+            <p class="signature-script">Srujan N</p>
+            <p><strong>(Srujan)</strong></p>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; <span class="current-year">2026</span> Srujan N. All rights reserved.</p>
+      <nav aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/planeloverpilot" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
